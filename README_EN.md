@@ -26,6 +26,12 @@ Works with iPhone, iPad, Apple TV and Mac apps, including older versions and app
 
 </div>
 
+> [!CAUTION]
+> **Security Warning — Impersonation Site (`ipadn.cn`):** iPadn has **NO standalone official website**.
+> - The domain `ipadn.cn` is **NOT** registered, owned, or operated by the author and has **no affiliation whatsoever** with iPadn.
+> - Because iPadn handles Apple Account sign-in and 2FA, **never download IPAs or subscribe to signing sources from `ipadn.cn` or any unofficial site, and never enter your Apple Account credentials into unverified packages** (high risk of tampered builds, credential phishing, or fraud).
+> - **Only Official Channels:** Archived GitHub repo [github.com/mengangs/ipadn](https://github.com/mengangs/ipadn) (`v2.3.5`), Afdian [afdian.com/a/mengangs](https://afdian.com/a/mengangs), Official Telegram Channel [`@ipadn_official`](https://t.me/ipadn_official), and [`@ipadn_bot`](https://t.me/ipadn_bot) (for sponsor group access). Any site, package, or paid offer outside these channels is completely unaffiliated with the author.
+
 > [!IMPORTANT]
 > **Update & Distribution Notice (Starting v2.3.6)**:
 > - This public GitHub repository (`mengangs/ipadn`) **remains available as an archive at `v2.3.5`** (including Releases and `altstore-source.json`). No new code commits or public free IPA builds will be pushed here for `v2.3.6+`.
@@ -269,6 +275,8 @@ tun:
 
 Keep LocalDevVPN or your `10.7.0.1`-loopback-enabled proxy connected, return to iPadn and tap “Check Connection”. Once it says connected, you can install seamlessly.
 
+> 💡 **No Wi‑Fi tip:** If you are on cellular data without Wi‑Fi and native install cannot reach the local installation service, finish downloading the IPA first, turn on **✈️ Airplane Mode**, connect LocalDevVPN (or your `10.7.0.1`-loopback-enabled proxy), and run Native Install offline — then turn Airplane Mode back off when done.
+
 Pairing stops working after changing the passcode, restoring the device or untrusting the computer; pair again then. The pairing file is a connection credential for your device, so never share it.
 
 You can also tap the share button to hand the package to another installation tool.
@@ -352,8 +360,9 @@ You only need the computer once. After the pairing file is imported, it keeps wo
 <details>
 <summary><b>Native install says it can't reach the installation service?</b></summary>
 
-- Make sure LocalDevVPN is connected, **or** enable `10.7.0.1` loopback and reconnect in Shadowrocket, Karing, Loon, Surge, Egern, Quantumult X, Stash / Clash Mi, or sing-box as shown under [Native install](#native-install), with Wi-Fi enabled.
-- If a proxy app's loopback still fails to connect, turn off `include-all-networks` (if enabled) and IPv6 VIF; on cellular data, switch to Wi-Fi or fall back to LocalDevVPN.
+- Make sure LocalDevVPN is connected, **or** enable `10.7.0.1` loopback and reconnect in Shadowrocket, Egern, Karing, Loon, Surge, Quantumult X, Stash / Clash Mi, or sing-box as shown under [Native install](#native-install), with Wi-Fi enabled.
+- **No Wi‑Fi available:** After downloading the IPA, turn on **✈️ Airplane Mode** and connect LocalDevVPN or your loopback-enabled proxy to native-install offline, then turn Airplane Mode off afterwards.
+- If a proxy app's loopback still fails to connect, turn off `include-all-networks` (if enabled) and IPv6 VIF.
 - If it says the pairing file is invalid, pair again (on iOS 27 or later, just tap “Pair on This Device”).
 </details>
 
