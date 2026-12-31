@@ -16,7 +16,7 @@
 [![许可证](https://img.shields.io/github/license/mengangs/ipadn?label=%E8%AE%B8%E5%8F%AF%E8%AF%81&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAzYTEgMSAwIDAgMC0xIDF2MUg1LjVhMSAxIDAgMSAwIDAgMmguMzhsLTIuNiA1LjJBMy41IDMuNSAwIDAgMCA2LjUgMTZhMy41IDMuNSAwIDAgMCAzLjIyLTMuOEw3LjEyIDdIMTF2MTJIN2ExIDEgMCAxIDAgMCAyaDEwYTEgMSAwIDEgMCAwLTJoLTRWN2gzLjg4bC0yLjYgNS4yQTMuNSAzLjUgMCAwIDAgMTcuNSAxNmEzLjUgMy41IDAgMCAwIDMuMjItMy44TDE4LjEyIDdoLjM4YTEgMSAwIDEgMCAwLTJIMTNWNGExIDEgMCAwIDAtMS0xeiIvPjwvc3ZnPg%3D%3D&labelColor=2E3136&color=525D73)](LICENSE)
 
 <p>
-  <a href="#支持-ipadn"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%20iPadn-%E5%85%8D%E8%B4%B9%E5%BC%80%E6%BA%90%20%C2%B7%20%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-B0436E?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=2E3136" alt="支持 iPadn"></a>
+  <a href="#支持-ipadn"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%20iPadn-%E8%8E%B7%E5%8F%96%E6%96%B0%E7%89%88%20%C2%B7%20%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-B0436E?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=2E3136" alt="支持 iPadn"></a>
   <a href="https://afdian.com/a/mengangs"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%B5%9E%E5%8A%A9%E6%94%AF%E6%8C%81-6759A8?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=2E3136" alt="爱发电赞助"></a>
 </p>
 
@@ -37,6 +37,7 @@
 > - 本公开 GitHub 仓库（`mengangs/ipadn`）保留不删库，代码、Release 与 AltStore 源均停留在 `v2.3.5` 归档留存。
 > - 从 **`v3.0.0`** 起，iPadn 改为仅提供官方编译版安装包与后续更新，**不再提供完整源代码**（`v2.6.2` 及之前版本的源码仍正常提供）。官方未签名安装包统一通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 与应用内在线更新获取：
 >   - **爱发电（一次性赞助）**：在 [**afdian.com/a/mengangs**](https://afdian.com/a/mengangs) 完成一次性赞助后（也欢迎多选几份多多支持，后续有新项目会优先向高赞助用户开放），把订单号私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 自动核验，即可直接领包并受邀加入赞助群交流反馈；
+>   - **没有 Telegram 也可自助获取与更新**：完成爱发电赞助后，可直接在**赞助后自动发送的私信**或爱发电**「仅发电可见」置顶动态**中获取首次引导安装包；签名安装后在 App 内「设置 › 支持与赞助」绑定爱发电订单号，即可通过「软件更新」一键在线升级至最新版，并在 App 内生成个人专属软件源与自助解绑设备（全程无需 Telegram，在线更新需可访问海外网络）；
 >   - **海外 USDT（BEP20）**：转账至下方 BEP20 地址后，将交易哈希（TxID）或截图私聊发给 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 人工核验发货；
 >   - **更新公告**：请关注 [官方 Telegram 频道 (`@ipadn_official`)](https://t.me/ipadn_official)（仅发文字更新与使用指南；GitHub Issues 保持只读归档）。
 
@@ -468,7 +469,7 @@ Apple 只允许下载你的账号拥有许可的应用。版本也可能已经�
 ## 后续版本与官方渠道说明
 
 - **公开仓库归档（v2.3.5）**：本公开 GitHub 仓库（含 Releases 与 `altstore-source.json`）保持在 **`v2.3.5`** 归档留存，不再同步后续版本代码或公开安装包。
-- **获取新版（v3.0.0+ 不含完整源码）**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 完成一次性赞助后，通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号获取官方编译版未签名 IPA、应用内在线更新及赞助群交流邀请（自 `v3.0.0` 起仅提供官方编译版，不再提供完整源代码；`v2.6.2` 及之前版本的源码仍正常提供）。海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 核验发货。
+- **获取新版（v3.0.0+ 不含完整源码）**：请前往 [**爱发电 (`afdian.com/a/mengangs`)**](https://afdian.com/a/mengangs) 完成一次性赞助后，通过 [**`@ipadn_bot`**](https://t.me/ipadn_bot) 验证订单号获取官方编译版未签名 IPA、应用内在线更新及赞助群交流邀请；**没有 Telegram 的用户**也可在爱发电自动回复私信或「仅发电可见」置顶动态中获取首次引导包，装好后在 App 内用爱发电订单号绑定并在线升级至最新版（自 `v3.0.0` 起仅提供官方编译版，不再提供完整源代码；`v2.6.2` 及之前版本的源码仍正常提供）。海外用户可通过上方 USDT (BEP20) 地址转账并私聊 `@ipadn_bot` 核验发货。
 - **官方 Telegram 公告频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（发布版本更新公告与使用说明）。
 - **GitHub Issues 只读归档**：历史 Issues（#1–#106）保留为只读检索归档，不再受理新提交；自行编译 `v2.3.5` 归档版本请见 [BUILDING.md](iPadn-iOS/BUILDING.md)。
 
